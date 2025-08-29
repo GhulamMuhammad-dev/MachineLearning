@@ -1,15 +1,20 @@
 
-from sklearn.datasets import load_iris
-import pandas as pd
+for i in range(10):
+    print("hello world")
 
-# Load the iris dataset
-iris = load_iris()
 
-# Create a DataFrame
-df = pd.DataFrame(data=iris.data, columns=iris.feature_names)
+fruit='banana'
 
-# Add the target column
-df['target'] = iris.target
+for i in fruit:
+    print(i)
 
-# Display the first 5 rows
-print(df.head())
+
+txt = "The best things, in life are free!"
+text2=txt.split(",")
+print("free" in txt)
+print(text2)
+
+
+theList="mangoo"
+
+print(theList[1:])
